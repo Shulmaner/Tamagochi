@@ -1,0 +1,24 @@
+<RCC>
+    <qresource prefix="/textures">
+        <file>room_background.png</file>
+        <file>lamp_off.png</file>
+        <file>lamp_on.png</file>
+        <file>food_bowl.png</file>
+        <file>cat_bed.png</file>
+        <file>cat_sprites.png</file>
+        <file>room_background_wall.png</file>
+        <file>bars_background.png</file>
+        <file>carpet.png</file>
+        <file>chair_right_face.png</file>
+        <file>door.png</file>
+        <file>food_icon.png</file>
+        <file>gamepad_icon.png</file>
+        <file>hanger.png</file>
+        <file>health_icon.png</file>
+        <file>shelf.png</file>
+        <file>sleep_icon.png</file>
+        <file>table.png</file>
+        <file>cat_spritesheet.png</file>
+        <file>progress_bar.png</file>
+    </qresource>
+</RCC>
